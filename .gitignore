@@ -1,0 +1,31 @@
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python build/dist
+build/
+dist/
+*.egg-info/
+
+# Temp files
+tmp/
+*.log
+
+# Project specific
+.gemini/
